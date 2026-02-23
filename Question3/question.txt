@@ -1,0 +1,43 @@
+Create a simple REST API using Express.js that tracks how many times a user visits a specific route using cookies.
+Each time the user visits the route, the server should:
+•	Check if a cookie named visitCount exists
+•	If it exists → increment the value
+•	If not → create it with value 1
+Functional Requirements
+1.	Visit Route
+Endpoint:
+GET /visit
+Behavior:
+•	If visitCount cookie does not exist:
+o	Set visitCount = 1
+•	If it exists:
+o	Increase value by 1
+•	Send response:
+{
+  "message": "You have visited this page 3 times"
+}
+________________________________________
+2.	Reset Counter
+Endpoint:
+GET /reset
+Behavior:
+•	Clear the visitCount cookie
+•	Return:
+{
+  "message": "Visit count reset"
+}
+
+Expected Output:
+/visit api call for the first time
+ 
+/visit api call for the third time
+
+ 
+
+
+
+Once I call /reset, it should reset
+ 
+Then If I again call /visit api then:
+ 
+
