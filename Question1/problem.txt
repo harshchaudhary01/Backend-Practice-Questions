@@ -1,0 +1,44 @@
+Problem Statement 1:
+Build APIs using Express.js that manages a list of students stored in memory (static array).
+The server should support CRUD operations using HTTP methods.
+Required Input
+The API should accept the following inputs:
+
+1.	Create Student (POST)
+Endpoint:
+POST /students
+Request Body (JSON):
+{
+  "name": "John",
+  "age": 22,
+  "course": "Computer Science"
+}
+
+________________________________________
+2.	Get All Students (GET)
+GET /students
+________________________________________
+3.	Get Student by ID (GET)
+GET /students/:id
+Example:
+GET /students/1
+________________________________________
+4.	 Update Student (PUT)
+PUT /students/:id
+Request Body (JSON):
+{
+  "name": "John Updated",
+  "age": 23,
+  "course": "Software Engineering"
+}
+________________________________________
+5.	Delete Student (DELETE)
+DELETE /students/:id
+Example:
+DELETE /students/1
+________________________________________
+📦 Static Data
+let students = [
+  { id: 1, name: "Alice", age: 21, course: "Math" },
+  { id: 2, name: "Bob", age: 22, course: "Physics" }
+];
