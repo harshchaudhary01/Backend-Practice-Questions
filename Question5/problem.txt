@@ -1,0 +1,8 @@
+
+Problem Statement 5:
+Create APIs for CRUD operation in MongoDB, Product Data should be store in the database.
+a.). Write an API to fetch all the data from the database for the Products, along with the ID as well.
+b.)Write an API to save new Product in the DB.
+
+c.) Write an API to update the product data by its ID in the Database
+d.)Write an API to delete the product by its ID in the Database.
