@@ -1,0 +1,28 @@
+Problem Statement  2:
+Create a small API using Express.js that:
+•	Uses static data (array)
+•	Has logging middleware
+•	Has validation middleware
+•	Uses next() properly
+Input 1:
+GET - http://localhost:3000/products
+Expected Output: In Terminal 
+Middleware called: Api Info: Get/Products
+
+Input 2:
+POST - http://localhost:3000/products
+{
+    name: "Laptop",
+    price: 35000
+}
+Expected Output:
+Middleware called: Api Info: Post/Products
+
+Input 3: If I am giving incorrect input for POST api then validation should be done in the middleware
+{
+    price: 45000
+}
+Expected Output:
+{
+    message: "Name and Price are required"
+}
